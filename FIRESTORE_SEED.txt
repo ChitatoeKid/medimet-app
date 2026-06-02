@@ -1,0 +1,46 @@
+══════════════════════════════════════════════════
+  FIRESTORE SEED DATA — paste into Firebase Console
+══════════════════════════════════════════════════
+
+── COLLECTION: users ──────────────────────────────
+
+Document 1 (Admin account)
+  name      : "Admin Medimet"
+  email     : "admin@medimet.com"
+  password  : "admin123"
+  phone     : "08111000001"
+  role      : "admin"
+
+Document 2 (Normal user)
+  name      : "Budi Santoso"
+  email     : "user@medimet.com"
+  password  : "user123"
+  phone     : "08222000002"
+  role      : "user"
+
+── COLLECTION: doctors ────────────────────────────
+
+Document 1
+  name          : "Dr. Sarah Johnson"
+  specialty     : "General Practitioner"
+  availableTime : "09:00 - 12:00"
+
+Document 2
+  name          : "Dr. Michael Chen"
+  specialty     : "Cardiologist"
+  availableTime : "13:00 - 17:00"
+
+Document 3
+  name          : "Dr. Amira Patel"
+  specialty     : "Dermatologist"
+  availableTime : "10:00 - 14:00"
+
+Document 4
+  name          : "Dr. James Wilson"
+  specialty     : "Pediatrician"
+  availableTime : "08:00 - 11:00"
+
+──────────────────────────────────────────────────
+NOTE: appointments/ is created automatically
+      when the first booking is made.
+══════════════════════════════════════════════════

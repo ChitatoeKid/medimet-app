@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "588295178312",
+    "project_id": "medimet-app",
+    "storage_bucket": "medimet-app.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:588295178312:android:aacb89feb75b5ddc4b307d",
+        "android_client_info": {
+          "package_name": "com.example.medimet_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCSFLQfHzS1xa5dUCBBK2KLXg6DSV7L7cI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
